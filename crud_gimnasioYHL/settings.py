@@ -27,7 +27,7 @@ SECRET_KEY = 'django-insecure-in4qb5!k*2kfso=x0)248$&7sq(x8pvi5z6zd5n-a+iywbwnfy
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
