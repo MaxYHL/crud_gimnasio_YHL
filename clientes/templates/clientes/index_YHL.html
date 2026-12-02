@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Gimnasio</title>
+        <link rel="stylesheet" href="estilos.css">
+        <link rel="stylesheet" href="boxicons.min.css">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <h1>IronHouse</h1>
+            <a href="#" class="logo">Gimnasio</a>
+
+            <nav class="menu" aria-label="Menú principal">
+                <a href="#home">Inicio</a>
+                <a href="#rutinas">Rutinas</a>
+                <a href="#entrenadores">Entrenadores</a>
+                <a href="#contacto" class="Contacto">Contacto</a>
+            </nav>
+
+            <div class="menu2">
+                <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+                <a href="#"><i class='bx bxl-facebook'></i></a>
+                <div class="bx bx-menu" id="menu-icon"></div>
+            </div>
+        </header>
+
+        <section class="hero" id="home">
+            <div class="hero-text" data-aos="fade-up">
+                <h5 id="typed">Entrena</h5>
+                <h1>Transforma tu cuerpo</h1>
+                <p>
+                    Mejora tu condición física <br>
+                    y alcanza tus objetivos
+                </p>
+                <a href="#" class="btn">Únete ahora</a>
+            </div>
+        </section>
+
+        <section class="Columnas" id="rutinas">
+            <h2>Entrena con los mejores</h2>
+            <p>Conoce a nuestros entrenadores y sus rutinas</p>
+
+            <div data-aos="zoom-in-up" class="col-content">
+                <div class="row">
+                    <div class="row-img">
+                        <img src="img/gim1.jpg" alt="Gimnasios Mas Buscados">
+                    </div>
+                    <h4>Gimnasios Mas Buscados</h4>
+                </div>
+
+                <div data-aos="zoom-in-up" class="row">
+                    <div class="row-img">
+                        <img src="img/gim2.jpg" alt="Entrenadores">
+                    </div>
+                    <h4>Gimnasios Mas Famosos</h4>
+                </div>
+
+                <div data-aos="zoom-in-up" class="row">
+                    <div class="row-img">
+                        <img src="img/gim3.jpg" alt="Rutinas">
+                    </div>
+                    <h4>Rutinas</h4>
+                </div>
+            </div>
+        </section>
+
+        <section class="aviso" id="entrenadores">
+            <div class="aviso-img">
+                <img src="img/gim4.jpg" alt="Recetas">
+            </div>
+
+            <div class="aviso-text">
+                <h5>Recluta a tus mejores entrenadores</h5>
+                <h2>Inscríbete ahora</h2>
+                <p>Todavia hay lugares disponibles</p>
+                <a href="#" class="btn">Inscribete</a>
+            </div>
+        </section>
+
+        <section class="contacto-seccion" id="contacto">
+            <h2>Contáctanos</h2>
+            <p>¿Tienes dudas o quieres más información? Escríbenos.</p>
+
+            <form id="form-contacto" class="form-contacto">
+                <div class="form-grupo">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
+                </div>
+
+                <div class="form-grupo">
+                    <label for="email">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com">
+                </div>
+
+                <div class="form-grupo">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..."></textarea>
+                </div>
+
+                <button type="submit" class="btn">Enviar</button>
+                <p id="mensaje-alerta" style="margin-top: 15px; font-weight: bold;"></p>
+            </form>
+        </section>
+
+        <section>
+            <div class="swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <article class="categoria-Gimnasio">
+                            <img class="cat-gimnasio-imagen" src="img/gim4.jpg" alt="Gimnasio">
+                            <div class="categoria-gimnasio-content">
+                                <h3>Gimnasios</h3>
+                                <p>Encuentra los mejores gimnasios cerca de ti y mejora tu condición física.</p>
+                                <a href="#" class="categoria-gimnasio-link">Ver más</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="categoria-Gimnasio">
+                            <img class="cat-gimnasio-imagen" src="img/gim2.jpg" alt="Entrenadores">
+                            <div class="categoria-gimnasio-content">
+                                <h3>Entrenadores</h3>
+                                <p>Conoce a entrenadores certificados y encuentra al ideal para tus objetivos.</p>
+                                <a href="#" class="categoria-gimnasio-link">Ver más</a>
+                    </div>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="categoria-Gimnasio">
+                            <img class="cat-gimnasio-imagen" src="img/gim3.jpg" alt="Clases">
+                            <div class="categoria-gimnasio-content">
+                                <h3>Clases</h3>
+                                <p>Descubre una variedad de clases para mejorar tu salud y bienestar.</p>
+                                <a href="#" class="categoria-gimnasio-link">Ver más</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-scrollbar"></div>
+            </div>
+        </section>
+
+        <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script src="js/script.js"></script>
+        <script>
+            AOS.init();
+        </script>
+    </body>
+</html>
