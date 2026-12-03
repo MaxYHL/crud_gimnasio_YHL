@@ -5,8 +5,8 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Gimnasio</title>
         {% load static %}
-        <link rel="stylesheet" href="{% static 'estilos.css' %}">
-        <link rel="stylesheet" href="{% static 'boxicons.min.css' %}">
+        <link rel="stylesheet" href="{% static 'clientes/estilos.css' %}">
+        <link rel="stylesheet" href="{% static 'clientes/boxicons.min.css' %}">
         <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
         <link href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" rel="stylesheet">
     </head>
@@ -48,21 +48,21 @@
             <div data-aos="zoom-in-up" class="col-content">
                 <div class="row">
                     <div class="row-img">
-                        <img src="img/gim1.jpg" alt="Gimnasios Mas Buscados">
+                        <img src="{% static 'clientes/img/gim1.jpg' %}" alt="Gimnasios Mas Buscados">
                     </div>
                     <h4>Gimnasios Mas Buscados</h4>
                 </div>
 
                 <div data-aos="zoom-in-up" class="row">
                     <div class="row-img">
-                        <img src="img/gim2.jpg" alt="Entrenadores">
+                        <img src="{% static 'clientes/img/gim2.jpg' %}" alt="Entrenadores">
                     </div>
                     <h4>Gimnasios Mas Famosos</h4>
                 </div>
 
                 <div data-aos="zoom-in-up" class="row">
                     <div class="row-img">
-                        <img src="img/gim3.jpg" alt="Rutinas">
+                        <img src="{% static 'clientes/img/gim3.jpg' %}" alt="Rutinas">
                     </div>
                     <h4>Rutinas</h4>
                 </div>
@@ -71,7 +71,7 @@
 
         <section class="aviso" id="entrenadores">
             <div class="aviso-img">
-                <img src="img/gim4.jpg" alt="Recetas">
+                <img src="{% static 'clientes/img/gim4.jpg' %}" alt="Recetas">
             </div>
 
             <div class="aviso-text">
@@ -112,7 +112,7 @@
                 <div class="swiper-wrapper">
                     <div class="swiper-slide">
                         <article class="categoria-Gimnasio">
-                            <img class="cat-gimnasio-imagen" src="img/gim4.jpg" alt="Gimnasio">
+                            <img class="cat-gimnasio-imagen" src="{% static 'clientes/img/gim4.jpg' %}" alt="Gimnasio">
                             <div class="categoria-gimnasio-content">
                                 <h3>Gimnasios</h3>
                                 <p>Encuentra los mejores gimnasios cerca de ti y mejora tu condición física.</p>
@@ -122,7 +122,7 @@
                     </div>
                     <div class="swiper-slide">
                         <article class="categoria-Gimnasio">
-                            <img class="cat-gimnasio-imagen" src="img/gim2.jpg" alt="Entrenadores">
+                            <img class="cat-gimnasio-imagen" src="{% static 'clientes/img/gim2.jpg' %}" alt="Entrenadores">
                             <div class="categoria-gimnasio-content">
                                 <h3>Entrenadores</h3>
                                 <p>Conoce a entrenadores certificados y encuentra al ideal para tus objetivos.</p>
@@ -132,7 +132,7 @@
                     </div>
                     <div class="swiper-slide">
                         <article class="categoria-Gimnasio">
-                            <img class="cat-gimnasio-imagen" src="img/gim3.jpg" alt="Clases">
+                            <img class="cat-gimnasio-imagen" src="{% static 'clientes/img/gim3.jpg' %}" alt="Clases">
                             <div class="categoria-gimnasio-content">
                                 <h3>Clases</h3>
                                 <p>Descubre una variedad de clases para mejorar tu salud y bienestar.</p>
